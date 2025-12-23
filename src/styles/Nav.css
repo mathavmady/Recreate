@@ -1,0 +1,98 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: white;
+  font-weight: 500;
+  border-bottom: 1px solid rgb(88, 87, 87);
+  font-family: DM sans;
+}
+
+.icon {
+  display: flex;
+  gap: 12px;
+}
+
+.details {
+  display: flex;
+  font-size: 14px;
+  gap: 20px;
+  align-items: center;
+}
+
+.sign {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.nav-items li {
+  position: relative;
+  list-style: none;
+}
+
+.f:hover,
+.y:hover,
+.g:hover,
+.tt:hover,
+.sign:hover,
+.l:hover {
+  color: rgb(96, 106, 248);
+}
+
+
+
+.l {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s ease;
+}
+.shop-count{
+  position: relative;
+  width: 12px;
+  height: 12px;
+  background-color: rgb(20, 238, 147);
+  border-radius: 50%;
+  border: 1px solid white;
+}
+.shop-c{
+  position: relative;
+  left: 10px;
+  bottom: 4px;
+}
+.shop-count2{
+  position: relative;
+  width: 5px;
+  height: 5px;
+  background-color: rgb(78, 214, 157);
+  border-radius: 50%;
+  border: 1px solid white;
+  bottom: 11px;
+  left: 3px;
+}
+.link {
+  display: flex;
+  gap: 40px;
+  color: white;
+  font-family: DM sans;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+  .link {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+}
+
+.item {
+  color: white;
+  text-decoration: none;
+}

@@ -1,0 +1,21 @@
+.sym-container{
+    display: flex;
+    align-items: center;
+    margin: 50px 0px;
+    gap:80px;
+    justify-content: center;
+    margin-bottom: 200px ;
+}
+.sym-i.i4{
+    width: 100px;
+    height: 25px;
+}
+.sym-i.i3{
+ width: 100px;
+    height: 30px;
+}
+ .sym-i.i1{
+     width: 120px;
+    height: 40px;
+
+ }

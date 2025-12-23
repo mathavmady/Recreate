@@ -1,0 +1,22 @@
+.aim-text1{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 100px auto 0 auto;
+  max-width: 800px;
+}
+.aim{
+    font-size: 38px;
+    color: rgb(44, 30, 75);
+    line-height: 45px;
+    margin: 0;
+}
+.aim-text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 20px;
+}

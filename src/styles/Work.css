@@ -1,0 +1,46 @@
+
+.work-contain{
+    text-align: center;
+    background-color:#f7f8ff;
+    display: flex;
+    justify-content: center;
+}
+.work-head{
+      font-size: 42px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: #1e0453;
+  text-align: center;
+}
+.work-p{
+     color:rgb(167, 167, 190);
+}
+.w-btn {
+  background-color: rgb(26, 104, 248);
+  color: white;
+  height: 55px;
+  width: 150px;
+  border-radius: 8px;
+  border: 0;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.w-btn:hover {
+  background-color: rgb(64, 2, 179);
+}
+
+.w-btn-container {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 20px;
+  justify-content: center;
+}
+.word-w{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    text-align: center;
+    margin: 120px 330px;
+}
